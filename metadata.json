@@ -1,0 +1,5 @@
+{
+  "name": "ZenTask Manager",
+  "description": "A professional-grade task management application featuring smart task suggestions powered by Gemini AI, persistent storage, and a minimalist modern interface.",
+  "requestFramePermissions": []
+}
